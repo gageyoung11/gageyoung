@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:32:13.470Z",
+  "updatedAt": "2026-11-29T07:33:24.002Z",
   "from": "2026-11-29",
   "through": "2026-12-06",
   "leagues": [
@@ -74,9 +74,9 @@
       "home": "Mito Hollyhock",
       "away": "V-Varen Nagasaki",
       "venue": "Kasamatsu Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877541"
@@ -89,10 +89,10 @@
       "home": "Yokohama F. Marinos",
       "away": "FC Tokyo",
       "venue": "Nissan Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877523"
     },
@@ -104,10 +104,10 @@
       "home": "Kawasaki Frontale",
       "away": "Gamba Osaka",
       "venue": "Uvance Todoroki Stadium by Fujitsu",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Second Half",
+      "state": "in",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877540"
     },
@@ -119,9 +119,9 @@
       "home": "Nagoya Grampus",
       "away": "Avispa Fukuoka",
       "venue": "Toyota Stadium (Japan)",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Second Half",
+      "state": "in",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877538"
@@ -134,9 +134,9 @@
       "home": "Machida Zelvia",
       "away": "Tokyo Verdy 1969",
       "venue": "Machida Gion Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "First Half",
+      "state": "in",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877524"
@@ -1076,9 +1076,7 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [
-        "Apple TV"
-      ],
+      "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401933716"
     },
     {
@@ -1089,13 +1087,11 @@
       "home": "Nashville SC",
       "away": "FC Cincinnati",
       "venue": "GEODIS Park",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Canceled",
+      "state": "post",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [
-        "Apple TV"
-      ],
+      "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401933736"
     },
     {
@@ -1584,21 +1580,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401878747"
     },
     {
-      "id": "401884714",
-      "league": "ger.1",
-      "date": "2026-12-05T17:30Z",
-      "timeConfirmed": true,
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "venue": "Deutsche Bank Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
-    },
-    {
       "id": "401882777",
       "league": "esp.1",
       "date": "2026-12-05T17:30Z",
@@ -1614,6 +1595,21 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882777"
+    },
+    {
+      "id": "401884714",
+      "league": "ger.1",
+      "date": "2026-12-05T17:30Z",
+      "timeConfirmed": true,
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "venue": "Deutsche Bank Park",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
     },
     {
       "id": "401874788",
