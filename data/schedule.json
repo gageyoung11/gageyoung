@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:20:56.748Z",
+  "updatedAt": "2026-11-29T19:14:12.339Z",
   "from": "2026-11-29",
   "through": "2026-12-06",
   "leagues": [
@@ -149,8 +149,8 @@
       "home": "Udinese",
       "away": "Fiorentina",
       "venue": "Stadio Friuli",
-      "status": "Second Half",
-      "state": "in",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
@@ -167,8 +167,8 @@
       "home": "Everton",
       "away": "Liverpool",
       "venue": "Hill Dickinson Stadium",
-      "status": "Second Half",
-      "state": "in",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "1",
       "awayScore": "1",
       "broadcasters": [
@@ -185,10 +185,10 @@
       "home": "Valencia",
       "away": "Osasuna",
       "venue": "Mestalla Stadium",
-      "status": "First Half",
-      "state": "in",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -203,8 +203,8 @@
       "home": "Sassuolo",
       "away": "Napoli",
       "venue": "Mapei Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -221,10 +221,10 @@
       "home": "AJ Auxerre",
       "away": "Marseille",
       "venue": "Stade de l'Abbé-Deschamps",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "beIn Sports"
       ],
@@ -238,10 +238,10 @@
       "home": "Brighton & Hove Albion",
       "away": "Newcastle United",
       "venue": "American Express Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [
         "USA Net",
         "Universo"
@@ -256,10 +256,10 @@
       "home": "Crystal Palace",
       "away": "Hull City",
       "venue": "Selhurst Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "3",
       "broadcasters": [
         "Peacock"
       ],
@@ -273,10 +273,10 @@
       "home": "Fulham",
       "away": "AFC Bournemouth",
       "venue": "Craven Cottage",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "Peacock"
       ],
@@ -290,10 +290,10 @@
       "home": "Sunderland",
       "away": "Tottenham Hotspur",
       "venue": "Stadium of Light",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "Peacock"
       ],
@@ -307,10 +307,10 @@
       "home": "SC Freiburg",
       "away": "RB Leipzig",
       "venue": "Europa-Park Stadion",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "2",
       "broadcasters": [
         "Fandango"
       ],
@@ -324,10 +324,10 @@
       "home": "Deportivo",
       "away": "Barcelona",
       "venue": "Riazor",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "5",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -342,10 +342,10 @@
       "home": "Toulouse",
       "away": "Stade Rennais",
       "venue": "Stadium Municipal de Toulouse",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "2",
       "broadcasters": [
         "beIn Sports"
       ],
@@ -359,10 +359,10 @@
       "home": "Arsenal",
       "away": "Manchester City",
       "venue": "Emirates Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "2",
       "broadcasters": [
         "USA Net",
         "Tele"
@@ -377,10 +377,10 @@
       "home": "TSG Hoffenheim",
       "away": "FC Augsburg",
       "venue": "PreZero Arena",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "4",
       "broadcasters": [
         "Fandango"
       ],
@@ -394,9 +394,9 @@
       "home": "AS Roma",
       "away": "Monza",
       "venue": "Olimpico",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
       "awayScore": "0",
       "broadcasters": [
         "Paramount+"
@@ -411,10 +411,10 @@
       "home": "Celta Vigo",
       "away": "Villarreal",
       "venue": "Balaidos",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Second Half",
+      "state": "in",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -429,9 +429,9 @@
       "home": "Borussia Dortmund",
       "away": "Bayer Leverkusen",
       "venue": "Signal Iduna Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "First Half",
+      "state": "in",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "Fandango"
@@ -446,8 +446,8 @@
       "home": "Coritiba",
       "away": "Flamengo",
       "venue": "Couto Pereira",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [],
@@ -461,8 +461,8 @@
       "home": "Vitória",
       "away": "Santos",
       "venue": "Estadio Manoel Barradas",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "In Progress",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [],
