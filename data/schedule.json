@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:41:25.213Z",
+  "updatedAt": "2026-11-30T19:25:08.518Z",
   "from": "2026-11-30",
   "through": "2026-12-07",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Lecce",
       "away": "Atalanta",
       "venue": "Via Del Mare",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "In Progress",
+      "state": "in",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "Paramount+"
       ],
@@ -211,6 +211,36 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879218"
+    },
+    {
+      "id": "401931999",
+      "league": "mex.1",
+      "date": "2026-12-02T20:00Z",
+      "timeConfirmed": false,
+      "home": "Monterrey",
+      "away": "Guadalajara",
+      "venue": "Estadio BBVA",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401931999"
+    },
+    {
+      "id": "401931984",
+      "league": "mex.1",
+      "date": "2026-12-02T20:00Z",
+      "timeConfirmed": false,
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "venue": "Estadio Nemesio Díez Riega",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401931984"
     },
     {
       "id": "401879223",
@@ -523,7 +553,7 @@
     {
       "id": "401933735",
       "league": "usa.1",
-      "date": "2026-12-03T01:00Z",
+      "date": "2026-12-03T01:30Z",
       "timeConfirmed": true,
       "home": "St. Louis CITY SC",
       "away": "LAFC",
@@ -661,6 +691,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882786"
@@ -785,6 +816,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882780"
@@ -954,6 +986,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882779"
@@ -1018,6 +1051,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882777"
@@ -1036,23 +1070,6 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
-    },
-    {
-      "id": "401874788",
-      "league": "ita.1",
-      "date": "2026-12-05T19:45Z",
-      "timeConfirmed": true,
-      "home": "Napoli",
-      "away": "Lecce",
-      "venue": "Stadio Diego Armando Maradona",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
     },
     {
       "id": "401876382",
@@ -1115,6 +1132,23 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401876379"
     },
     {
+      "id": "401874788",
+      "league": "ita.1",
+      "date": "2026-12-05T19:45Z",
+      "timeConfirmed": true,
+      "home": "Napoli",
+      "away": "Lecce",
+      "venue": "Stadio Diego Armando Maradona",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
+    },
+    {
       "id": "401879214",
       "league": "eng.1",
       "date": "2026-12-05T20:00Z",
@@ -1142,9 +1176,40 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882783"
+    },
+    {
+      "id": "401931985",
+      "league": "mex.1",
+      "date": "2026-12-05T20:00Z",
+      "timeConfirmed": false,
+      "home": "Cruz Azul",
+      "away": "Toluca",
+      "venue": "Estadio Banorte",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401931985"
+    },
+    {
+      "id": "401931987",
+      "league": "mex.1",
+      "date": "2026-12-05T20:00Z",
+      "timeConfirmed": false,
+      "home": "Guadalajara",
+      "away": "Monterrey",
+      "venue": "Estadio Akron",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401931987"
     },
     {
       "id": "401892131",
@@ -1499,6 +1564,36 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882784"
+    },
+    {
+      "id": "401937453",
+      "league": "arg.1",
+      "date": "2026-12-06T20:00Z",
+      "timeConfirmed": false,
+      "home": "River Plate",
+      "away": "Independiente",
+      "venue": "Estadio Más Monumental",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937453"
+    },
+    {
+      "id": "401937487",
+      "league": "arg.1",
+      "date": "2026-12-06T20:00Z",
+      "timeConfirmed": false,
+      "home": "Rosario Central",
+      "away": "Boca Juniors",
+      "venue": "",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937487"
     },
     {
       "id": "401875011",
