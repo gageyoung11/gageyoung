@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:24:50.353Z",
+  "updatedAt": "2026-12-01T20:22:27.614Z",
   "from": "2026-12-01",
   "through": "2026-12-08",
   "leagues": [
@@ -74,8 +74,8 @@
       "home": "Coventry City",
       "away": "Ipswich Town",
       "venue": "Coventry Building Society Arena",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -1039,23 +1039,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
     },
     {
-      "id": "401874788",
-      "league": "ita.1",
-      "date": "2026-12-05T19:45Z",
-      "timeConfirmed": true,
-      "home": "Napoli",
-      "away": "Lecce",
-      "venue": "Stadio Diego Armando Maradona",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
-    },
-    {
       "id": "401876382",
       "league": "fra.1",
       "date": "2026-12-05T19:45Z",
@@ -1114,6 +1097,23 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876379"
+    },
+    {
+      "id": "401874788",
+      "league": "ita.1",
+      "date": "2026-12-05T19:45Z",
+      "timeConfirmed": true,
+      "home": "Napoli",
+      "away": "Lecce",
+      "venue": "Stadio Diego Armando Maradona",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
     },
     {
       "id": "401879214",
