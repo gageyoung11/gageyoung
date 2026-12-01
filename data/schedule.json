@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:46:38.420Z",
+  "updatedAt": "2026-12-01T14:24:50.353Z",
   "from": "2026-12-01",
   "through": "2026-12-08",
   "leagues": [
@@ -1573,7 +1573,7 @@
       "timeConfirmed": false,
       "home": "Rosario Central",
       "away": "Boca Juniors",
-      "venue": "",
+      "venue": "Gigante de Arroyito",
       "status": "Scheduled",
       "state": "pre",
       "homeScore": "0",
