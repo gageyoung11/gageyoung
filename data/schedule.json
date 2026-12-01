@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:12:46.056Z",
+  "updatedAt": "2026-12-01T08:46:38.420Z",
   "from": "2026-12-01",
   "through": "2026-12-08",
   "leagues": [
@@ -1149,6 +1149,23 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401882783"
     },
     {
+      "id": "401937601",
+      "league": "usa.1",
+      "date": "2026-12-06T00:30Z",
+      "timeConfirmed": true,
+      "home": "TBD Home",
+      "away": "Columbus Crew",
+      "venue": "",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Apple TV"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937601"
+    },
+    {
       "id": "401892131",
       "league": "aus.1",
       "date": "2026-12-06T02:00Z",
@@ -1450,6 +1467,23 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401875006"
     },
     {
+      "id": "401937455",
+      "league": "usa.1",
+      "date": "2026-12-06T17:00Z",
+      "timeConfirmed": true,
+      "home": "Charlotte FC",
+      "away": "FC Cincinnati",
+      "venue": "Bank of America Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Apple TV"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937455"
+    },
+    {
       "id": "401882782",
       "league": "esp.1",
       "date": "2026-12-06T17:30Z",
@@ -1546,6 +1580,42 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401937487"
+    },
+    {
+      "id": "401937600",
+      "league": "usa.1",
+      "date": "2026-12-06T20:30Z",
+      "timeConfirmed": true,
+      "home": "FC Dallas",
+      "away": "TBD Away",
+      "venue": "Toyota Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "FS1",
+        "FOX Deportes",
+        "Apple TV"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937600"
+    },
+    {
+      "id": "401937447",
+      "league": "usa.1",
+      "date": "2026-12-06T23:30Z",
+      "timeConfirmed": true,
+      "home": "Vancouver Whitecaps",
+      "away": "TBD Away",
+      "venue": "BC Place",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Apple TV"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937447"
     },
     {
       "id": "401931987",
