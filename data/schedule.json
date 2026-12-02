@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:33:29.873Z",
+  "updatedAt": "2026-12-02T08:48:08.684Z",
   "from": "2026-12-02",
   "through": "2026-12-09",
   "leagues": [
@@ -1534,36 +1534,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401882784"
     },
     {
-      "id": "401937453",
-      "league": "arg.1",
-      "date": "2026-12-06T20:00Z",
-      "timeConfirmed": false,
-      "home": "River Plate",
-      "away": "Independiente",
-      "venue": "Estadio Más Monumental",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401937453"
-    },
-    {
-      "id": "401937487",
-      "league": "arg.1",
-      "date": "2026-12-06T20:00Z",
-      "timeConfirmed": false,
-      "home": "Rosario Central",
-      "away": "Boca Juniors",
-      "venue": "Gigante de Arroyito",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401937487"
-    },
-    {
       "id": "401937600",
       "league": "usa.1",
       "date": "2026-12-06T20:30Z",
@@ -1582,6 +1552,21 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401937600"
     },
     {
+      "id": "401937453",
+      "league": "arg.1",
+      "date": "2026-12-06T22:00Z",
+      "timeConfirmed": true,
+      "home": "River Plate",
+      "away": "Independiente",
+      "venue": "Estadio Más Monumental",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937453"
+    },
+    {
       "id": "401937447",
       "league": "usa.1",
       "date": "2026-12-06T23:30Z",
@@ -1597,6 +1582,21 @@
         "Apple TV"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401937447"
+    },
+    {
+      "id": "401937487",
+      "league": "arg.1",
+      "date": "2026-12-07T01:00Z",
+      "timeConfirmed": true,
+      "home": "Rosario Central",
+      "away": "Boca Juniors",
+      "venue": "Gigante de Arroyito",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937487"
     },
     {
       "id": "401931987",
