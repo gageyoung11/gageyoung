@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:33:30.385Z",
+  "updatedAt": "2026-12-02T20:16:24.253Z",
   "from": "2026-12-02",
   "through": "2026-12-09",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Real Sociedad",
       "away": "Real Madrid",
       "venue": "Reale Arena",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "4",
       "broadcasters": [
         "ESPN2",
         "ESPN Deportes",
@@ -93,8 +93,8 @@
       "home": "Chelsea",
       "away": "Crystal Palace",
       "venue": "Stamford Bridge",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -110,10 +110,10 @@
       "home": "Hull City",
       "away": "Nottingham Forest",
       "venue": "The MKM Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [
         "Peacock"
       ],
@@ -127,10 +127,10 @@
       "home": "Liverpool",
       "away": "Sunderland",
       "venue": "Anfield",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "First Half",
+      "state": "in",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "USA Net",
         "Universo"
@@ -145,9 +145,9 @@
       "home": "Manchester City",
       "away": "Leeds United",
       "venue": "Etihad Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "First Half",
+      "state": "in",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "Peacock"
@@ -162,8 +162,8 @@
       "home": "AFC Bournemouth",
       "away": "Brighton & Hove Albion",
       "venue": "Vitality Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -179,8 +179,8 @@
       "home": "Aston Villa",
       "away": "Everton",
       "venue": "Villa Park",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -196,8 +196,8 @@
       "home": "Brentford",
       "away": "Arsenal",
       "venue": "Gtech Community Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -213,8 +213,8 @@
       "home": "Newcastle United",
       "away": "Manchester United",
       "venue": "St. James' Park",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -257,21 +257,6 @@
         "Apple TV"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401933719"
-    },
-    {
-      "id": "401933720",
-      "league": "usa.1",
-      "date": "2026-12-03T00:30Z",
-      "timeConfirmed": true,
-      "home": "Inter Miami CF",
-      "away": "Columbus Crew",
-      "venue": "Nu Stadium",
-      "status": "Canceled",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401933720"
     },
     {
       "id": "401841338",
@@ -424,51 +409,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401841342"
     },
     {
-      "id": "401933718",
-      "league": "usa.1",
-      "date": "2026-12-03T01:00Z",
-      "timeConfirmed": true,
-      "home": "Chicago Fire FC",
-      "away": "Charlotte FC",
-      "venue": "SeatGeek Stadium",
-      "status": "Canceled",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401933718"
-    },
-    {
-      "id": "401933716",
-      "league": "usa.1",
-      "date": "2026-12-03T01:00Z",
-      "timeConfirmed": true,
-      "home": "FC Dallas",
-      "away": "Portland Timbers",
-      "venue": "Toyota Stadium",
-      "status": "Canceled",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401933716"
-    },
-    {
-      "id": "401933736",
-      "league": "usa.1",
-      "date": "2026-12-03T01:00Z",
-      "timeConfirmed": true,
-      "home": "Nashville SC",
-      "away": "FC Cincinnati",
-      "venue": "GEODIS Park",
-      "status": "Canceled",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401933736"
-    },
-    {
       "id": "401933735",
       "league": "usa.1",
       "date": "2026-12-03T01:30Z",
@@ -484,21 +424,6 @@
         "Apple TV"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401933735"
-    },
-    {
-      "id": "401933717",
-      "league": "usa.1",
-      "date": "2026-12-03T02:00Z",
-      "timeConfirmed": true,
-      "home": "Vancouver Whitecaps",
-      "away": "Real Salt Lake",
-      "venue": "BC Place",
-      "status": "Canceled",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401933717"
     },
     {
       "id": "401931984",
@@ -1004,6 +929,23 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401878747"
     },
     {
+      "id": "401884714",
+      "league": "ger.1",
+      "date": "2026-12-05T17:30Z",
+      "timeConfirmed": true,
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "venue": "Deutsche Bank Park",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Fandango"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
+    },
+    {
       "id": "401882777",
       "league": "esp.1",
       "date": "2026-12-05T17:30Z",
@@ -1020,23 +962,6 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882777"
-    },
-    {
-      "id": "401884714",
-      "league": "ger.1",
-      "date": "2026-12-05T17:30Z",
-      "timeConfirmed": true,
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "venue": "Deutsche Bank Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Fandango"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
     },
     {
       "id": "401874788",
