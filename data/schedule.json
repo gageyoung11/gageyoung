@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:48:08.684Z",
+  "updatedAt": "2026-12-02T14:33:30.385Z",
   "from": "2026-12-02",
   "through": "2026-12-09",
   "leagues": [
@@ -592,7 +592,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884718"
     },
     {
@@ -624,7 +626,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876378"
     },
     {
@@ -799,7 +803,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884712"
     },
     {
@@ -814,7 +820,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884716"
     },
     {
@@ -829,7 +837,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884713"
     },
     {
@@ -844,7 +854,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884717"
     },
     {
@@ -859,7 +871,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884715"
     },
     {
@@ -952,7 +966,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876384"
     },
     {
@@ -1017,7 +1033,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
     },
     {
@@ -1049,7 +1067,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876382"
     },
     {
@@ -1269,7 +1289,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "Paramount+"
+        "CBSSN"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401875017"
     },
@@ -1334,7 +1354,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "Paramount+"
+        "CBSSN"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401875029"
     },
@@ -1350,7 +1370,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876377"
     },
     {
@@ -1365,7 +1387,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884711"
     },
     {
@@ -1428,7 +1453,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884710"
     },
     {
@@ -1512,7 +1539,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876383"
     },
     {
