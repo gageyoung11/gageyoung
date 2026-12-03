@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:38:51.068Z",
+  "updatedAt": "2026-12-03T20:16:02.454Z",
   "from": "2026-12-03",
   "through": "2026-12-10",
   "leagues": [
@@ -74,8 +74,8 @@
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "venue": "Tottenham Hotspur Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -587,23 +587,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
     },
     {
-      "id": "401874788",
-      "league": "ita.1",
-      "date": "2026-12-05T19:45Z",
-      "timeConfirmed": true,
-      "home": "Napoli",
-      "away": "Lecce",
-      "venue": "Stadio Diego Armando Maradona",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
-    },
-    {
       "id": "401876382",
       "league": "fra.1",
       "date": "2026-12-05T19:45Z",
@@ -664,6 +647,23 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876379"
+    },
+    {
+      "id": "401874788",
+      "league": "ita.1",
+      "date": "2026-12-05T19:45Z",
+      "timeConfirmed": true,
+      "home": "Napoli",
+      "away": "Lecce",
+      "venue": "Stadio Diego Armando Maradona",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
     },
     {
       "id": "401879214",
