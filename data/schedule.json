@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:44:31.390Z",
+  "updatedAt": "2026-12-04T13:39:19.166Z",
   "from": "2026-12-04",
   "through": "2026-12-11",
   "leagues": [
@@ -74,9 +74,9 @@
       "home": "FC Tokyo",
       "away": "Kawasaki Frontale",
       "venue": "Japan National Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877522"
