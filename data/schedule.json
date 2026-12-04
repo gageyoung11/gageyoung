@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T20:16:02.454Z",
-  "from": "2026-12-03",
-  "through": "2026-12-10",
+  "updatedAt": "2026-12-04T02:39:27.701Z",
+  "from": "2026-12-04",
+  "through": "2026-12-11",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,39 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401878749",
-      "league": "eng.1",
-      "date": "2026-12-03T20:00Z",
-      "timeConfirmed": true,
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "venue": "Tottenham Hotspur Stadium",
-      "status": "First Half",
-      "state": "in",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net",
-        "Universo"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878749"
-    },
-    {
-      "id": "401931999",
-      "league": "mex.1",
-      "date": "2026-12-04T03:00Z",
-      "timeConfirmed": true,
-      "home": "Monterrey",
-      "away": "Guadalajara",
-      "venue": "Estadio BBVA",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401931999"
-    },
     {
       "id": "401877522",
       "league": "jpn.1",
@@ -587,6 +554,23 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401884714"
     },
     {
+      "id": "401874788",
+      "league": "ita.1",
+      "date": "2026-12-05T19:45Z",
+      "timeConfirmed": true,
+      "home": "Napoli",
+      "away": "Lecce",
+      "venue": "Stadio Diego Armando Maradona",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
+    },
+    {
       "id": "401876382",
       "league": "fra.1",
       "date": "2026-12-05T19:45Z",
@@ -647,23 +631,6 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876379"
-    },
-    {
-      "id": "401874788",
-      "league": "ita.1",
-      "date": "2026-12-05T19:45Z",
-      "timeConfirmed": true,
-      "home": "Napoli",
-      "away": "Lecce",
-      "venue": "Stadio Diego Armando Maradona",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874788"
     },
     {
       "id": "401879214",
@@ -1574,6 +1541,122 @@
         "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401915365"
+    },
+    {
+      "id": "401892128",
+      "league": "aus.1",
+      "date": "2026-12-11T08:40Z",
+      "timeConfirmed": true,
+      "home": "Adelaide United FC",
+      "away": "Macarthur FC",
+      "venue": "Hindmarsh Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892128"
+    },
+    {
+      "id": "401892127",
+      "league": "aus.1",
+      "date": "2026-12-11T10:45Z",
+      "timeConfirmed": true,
+      "home": "Perth Glory FC",
+      "away": "Melbourne City FC",
+      "venue": "HBF Park",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892127"
+    },
+    {
+      "id": "401884704",
+      "league": "ger.1",
+      "date": "2026-12-11T19:30Z",
+      "timeConfirmed": true,
+      "home": "Hamburg SV",
+      "away": "Schalke 04",
+      "venue": "Volksparkstadion",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884704"
+    },
+    {
+      "id": "401874775",
+      "league": "ita.1",
+      "date": "2026-12-11T19:45Z",
+      "timeConfirmed": true,
+      "home": "Udinese",
+      "away": "Frosinone",
+      "venue": "Stadio Friuli",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
+    },
+    {
+      "id": "401876375",
+      "league": "fra.1",
+      "date": "2026-12-11T19:45Z",
+      "timeConfirmed": true,
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "venue": "Stade de l'Abbé-Deschamps",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
+    },
+    {
+      "id": "401882773",
+      "league": "esp.1",
+      "date": "2026-12-11T20:00Z",
+      "timeConfirmed": true,
+      "home": "Elche",
+      "away": "Sevilla",
+      "venue": "Estadio Martínez Valero",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882773"
+    },
+    {
+      "id": "401892126",
+      "league": "aus.1",
+      "date": "2026-12-12T04:00Z",
+      "timeConfirmed": true,
+      "home": "Auckland FC",
+      "away": "Sydney FC",
+      "venue": "Go Media Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892126"
     }
   ]
 }
