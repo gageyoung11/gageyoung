@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:46:32.637Z",
+  "updatedAt": "2026-12-05T07:33:30.312Z",
   "from": "2026-12-05",
   "through": "2026-12-12",
   "leagues": [
@@ -74,9 +74,9 @@
       "home": "Tokyo Verdy 1969",
       "away": "Kyoto Sanga",
       "venue": "Tokyo Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877513"
@@ -89,8 +89,8 @@
       "home": "Urawa Red Diamonds",
       "away": "Nagoya Grampus",
       "venue": "Saitama Stadium 2002",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [],
@@ -104,10 +104,10 @@
       "home": "Cerezo Osaka",
       "away": "Mito Hollyhock",
       "venue": "Yodoko Sakura Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Second Half",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877520"
     },
@@ -119,9 +119,9 @@
       "home": "V-Varen Nagasaki",
       "away": "Shimizu S-Pulse",
       "venue": "PEACE STADIUM Connected by SoftBank",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Second Half",
+      "state": "in",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877509"
@@ -397,6 +397,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "CBS",
         "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401875023"
@@ -414,8 +415,8 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "Universo",
-        "NBC"
+        "NBC",
+        "Universo"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878747"
     },
