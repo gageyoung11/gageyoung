@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:33:30.312Z",
+  "updatedAt": "2026-12-05T20:36:09.290Z",
   "from": "2026-12-05",
   "through": "2026-12-12",
   "leagues": [
@@ -104,9 +104,9 @@
       "home": "Cerezo Osaka",
       "away": "Mito Hollyhock",
       "venue": "Yodoko Sakura Stadium",
-      "status": "Second Half",
-      "state": "in",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "1",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877520"
@@ -119,10 +119,10 @@
       "home": "V-Varen Nagasaki",
       "away": "Shimizu S-Pulse",
       "venue": "PEACE STADIUM Connected by SoftBank",
-      "status": "Second Half",
-      "state": "in",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "2",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877509"
     },
@@ -134,9 +134,9 @@
       "home": "Western Sydney Wanderers FC",
       "away": "Perth Glory FC",
       "venue": "CommBank Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "ESPN+"
@@ -151,9 +151,9 @@
       "home": "Chelsea",
       "away": "Liverpool",
       "venue": "Stamford Bridge",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
       "awayScore": "0",
       "broadcasters": [
         "Peacock"
@@ -168,10 +168,10 @@
       "home": "Racing Santander",
       "away": "Deportivo",
       "venue": "El Sardineros",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -186,9 +186,9 @@
       "home": "Monza",
       "away": "Como",
       "venue": "U-Power Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "Paramount+"
@@ -203,10 +203,10 @@
       "home": "1. FC Union Berlin",
       "away": "Hamburg SV",
       "venue": "Stadion An der Alten Försterei",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "Fandango"
       ],
@@ -220,10 +220,10 @@
       "home": "Bayer Leverkusen",
       "away": "Borussia Mönchengladbach",
       "venue": "BayArena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -237,9 +237,9 @@
       "home": "FC Augsburg",
       "away": "FC Cologne",
       "venue": "WWK Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "Fandango"
@@ -254,10 +254,10 @@
       "home": "RB Leipzig",
       "away": "Mainz",
       "venue": "Red Bull Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "3",
       "broadcasters": [
         "Fandango"
       ],
@@ -271,10 +271,10 @@
       "home": "SC Freiburg",
       "away": "TSG Hoffenheim",
       "venue": "Europa-Park Stadion",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -288,10 +288,10 @@
       "home": "AFC Bournemouth",
       "away": "Hull City",
       "venue": "Vitality Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "USA Net",
         "Universo"
@@ -306,10 +306,10 @@
       "home": "Aston Villa",
       "away": "Crystal Palace",
       "venue": "Villa Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "3",
       "broadcasters": [
         "Peacock"
       ],
@@ -323,31 +323,14 @@
       "home": "Leeds United",
       "away": "Ipswich Town",
       "venue": "Elland Road",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Peacock"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879211"
-    },
-    {
-      "id": "401879210",
-      "league": "eng.1",
-      "date": "2026-12-05T15:00Z",
-      "timeConfirmed": true,
-      "home": "Manchester United",
-      "away": "Coventry City",
-      "venue": "Old Trafford",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Peacock"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879210"
     },
     {
       "id": "401882779",
@@ -357,10 +340,10 @@
       "home": "Rayo Vallecano",
       "away": "Levante",
       "venue": "Estadio de Vallecas",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -375,14 +358,31 @@
       "home": "Lille",
       "away": "AJ Auxerre",
       "venue": "Decathlon Arena - Stade Pierre-Mauroy",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "beIn Sports"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876384"
+    },
+    {
+      "id": "401879210",
+      "league": "eng.1",
+      "date": "2026-12-05T16:35Z",
+      "timeConfirmed": true,
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "venue": "Old Trafford",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "1",
+      "broadcasters": [
+        "Peacock"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879210"
     },
     {
       "id": "401875023",
@@ -392,10 +392,10 @@
       "home": "Frosinone",
       "away": "Internazionale",
       "venue": "Stadio Benito Stirpe",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
+      "awayScore": "4",
       "broadcasters": [
         "CBS",
         "Paramount+"
@@ -410,8 +410,8 @@
       "home": "Nottingham Forest",
       "away": "Brighton & Hove Albion",
       "venue": "The City Ground",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -428,10 +428,10 @@
       "home": "Villarreal",
       "away": "Real Sociedad",
       "venue": "Estadio de la Cerámica",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -446,10 +446,10 @@
       "home": "Eintracht Frankfurt",
       "away": "Werder Bremen",
       "venue": "Deutsche Bank Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -463,10 +463,10 @@
       "home": "Napoli",
       "away": "Lecce",
       "venue": "Stadio Diego Armando Maradona",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Halftime",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [
         "Paramount+"
       ],
@@ -480,10 +480,10 @@
       "home": "AS Monaco",
       "away": "Angers",
       "venue": "Stade Louis II",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Halftime",
+      "state": "in",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "beIn Sports"
       ],
@@ -497,10 +497,10 @@
       "home": "Lens",
       "away": "Le Havre AC",
       "venue": "Stade Bollaert-Delelis",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Halftime",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876385"
     },
@@ -512,8 +512,8 @@
       "home": "Paris FC",
       "away": "Le Mans",
       "venue": "Stade Jean Bouin",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Halftime",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [],
@@ -527,8 +527,8 @@
       "home": "Strasbourg",
       "away": "Lorient",
       "venue": "Stade de la Meinau",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Halftime",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [],
@@ -542,8 +542,8 @@
       "home": "Brentford",
       "away": "Manchester City",
       "venue": "Gtech Community Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -559,8 +559,8 @@
       "home": "Barcelona",
       "away": "Celta Vigo",
       "venue": "Spotify Camp Nou",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "First Half",
+      "state": "in",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
