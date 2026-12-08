@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T08:24:10.677Z",
-  "from": "2026-12-07",
-  "through": "2026-12-14",
+  "updatedAt": "2026-12-08T02:10:39.423Z",
+  "from": "2026-12-08",
+  "through": "2026-12-15",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,58 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401875011",
-      "league": "ita.1",
-      "date": "2026-12-07T17:30Z",
-      "timeConfirmed": true,
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "venue": "Stadio Pier Luigi Penzo",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401875011"
-    },
-    {
-      "id": "401875107",
-      "league": "ita.1",
-      "date": "2026-12-07T19:45Z",
-      "timeConfirmed": true,
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "venue": "Stadio Artemio Franchi",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401875107"
-    },
-    {
-      "id": "401882778",
-      "league": "esp.1",
-      "date": "2026-12-07T20:00Z",
-      "timeConfirmed": true,
-      "home": "Sevilla",
-      "away": "Málaga",
-      "venue": "Ramón Sánchez Pizjuán Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882778"
-    },
     {
       "id": "401915290",
       "league": "uefa.champions",
@@ -443,6 +391,21 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401915365"
     },
     {
+      "id": "401938871",
+      "league": "mex.1",
+      "date": "2026-12-11T02:00Z",
+      "timeConfirmed": true,
+      "home": "Cruz Azul",
+      "away": "Guadalajara",
+      "venue": "Estadio Banorte",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401938871"
+    },
+    {
       "id": "401892128",
       "league": "aus.1",
       "date": "2026-12-11T08:40Z",
@@ -492,6 +455,21 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401884704"
     },
     {
+      "id": "401876375",
+      "league": "fra.1",
+      "date": "2026-12-11T19:45Z",
+      "timeConfirmed": true,
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "venue": "Stade de l'Abbé-Deschamps",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
+    },
+    {
       "id": "401874775",
       "league": "ita.1",
       "date": "2026-12-11T19:45Z",
@@ -507,21 +485,6 @@
         "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
-    },
-    {
-      "id": "401876375",
-      "league": "fra.1",
-      "date": "2026-12-11T19:45Z",
-      "timeConfirmed": true,
-      "home": "AJ Auxerre",
-      "away": "Toulouse",
-      "venue": "Stade de l'Abbé-Deschamps",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
     },
     {
       "id": "401882773",
@@ -969,6 +932,21 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882775"
+    },
+    {
+      "id": "401938808",
+      "league": "arg.1",
+      "date": "2026-12-12T22:00Z",
+      "timeConfirmed": true,
+      "home": "Rosario Central",
+      "away": "River Plate",
+      "venue": "Estadio Único Diego Armando Maradona",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401938808"
     },
     {
       "id": "401938766",
@@ -1432,6 +1410,21 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401882769"
     },
     {
+      "id": "401938872",
+      "league": "mex.1",
+      "date": "2026-12-14T02:07Z",
+      "timeConfirmed": true,
+      "home": "Guadalajara",
+      "away": "Cruz Azul",
+      "venue": "Estadio Akron",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401938872"
+    },
+    {
       "id": "401875032",
       "league": "ita.1",
       "date": "2026-12-14T17:30Z",
@@ -1497,6 +1490,23 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882772"
+    },
+    {
+      "id": "401892157",
+      "league": "aus.1",
+      "date": "2026-12-15T08:30Z",
+      "timeConfirmed": true,
+      "home": "Adelaide United FC",
+      "away": "Brisbane Roar FC",
+      "venue": "Hindmarsh Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892157"
     }
   ]
 }
