@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:10:39.423Z",
+  "updatedAt": "2026-12-08T18:38:57.873Z",
   "from": "2026-12-08",
   "through": "2026-12-15",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Viking FK",
       "away": "Feyenoord Rotterdam",
       "venue": "Viking Stadion",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Halftime",
+      "state": "in",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Paramount+"
       ],
@@ -91,10 +91,10 @@
       "home": "Villarreal",
       "away": "Sabah FK",
       "venue": "Estadio de la Cerámica",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Halftime",
+      "state": "in",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Paramount+"
       ],
@@ -130,6 +130,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "CBSSN",
         "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401915288"
@@ -335,6 +336,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "CBSSN",
         "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401915370"
@@ -455,21 +457,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401884704"
     },
     {
-      "id": "401876375",
-      "league": "fra.1",
-      "date": "2026-12-11T19:45Z",
-      "timeConfirmed": true,
-      "home": "AJ Auxerre",
-      "away": "Toulouse",
-      "venue": "Stade de l'Abbé-Deschamps",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
-    },
-    {
       "id": "401874775",
       "league": "ita.1",
       "date": "2026-12-11T19:45Z",
@@ -485,6 +472,21 @@
         "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
+    },
+    {
+      "id": "401876375",
+      "league": "fra.1",
+      "date": "2026-12-11T19:45Z",
+      "timeConfirmed": true,
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "venue": "Stade de l'Abbé-Deschamps",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
     },
     {
       "id": "401882773",
