@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T18:38:57.873Z",
-  "from": "2026-12-08",
-  "through": "2026-12-15",
+  "updatedAt": "2026-12-09T11:34:24.261Z",
+  "from": "2026-12-09",
+  "through": "2026-12-16",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,160 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401915290",
-      "league": "uefa.champions",
-      "date": "2026-12-08T17:45Z",
-      "timeConfirmed": true,
-      "home": "Viking FK",
-      "away": "Feyenoord Rotterdam",
-      "venue": "Viking Stadion",
-      "status": "Halftime",
-      "state": "in",
-      "homeScore": "2",
-      "awayScore": "1",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915290"
-    },
-    {
-      "id": "401915372",
-      "league": "uefa.champions",
-      "date": "2026-12-08T17:45Z",
-      "timeConfirmed": true,
-      "home": "Villarreal",
-      "away": "Sabah FK",
-      "venue": "Estadio de la Cerámica",
-      "status": "Halftime",
-      "state": "in",
-      "homeScore": "2",
-      "awayScore": "1",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915372"
-    },
-    {
-      "id": "401915289",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "venue": "OPAP Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915289"
-    },
-    {
-      "id": "401915288",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "AS Roma",
-      "away": "Sporting CP",
-      "venue": "Olimpico",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "CBSSN",
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915288"
-    },
-    {
-      "id": "401915286",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "venue": "Villa Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915286"
-    },
-    {
-      "id": "401915285",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "venue": "Spotify Camp Nou",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915285"
-    },
-    {
-      "id": "401915284",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "Bayern Munich",
-      "away": "Slavia Prague",
-      "venue": "Allianz Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915284"
-    },
-    {
-      "id": "401915371",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "venue": "Old Trafford",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915371"
-    },
-    {
-      "id": "401915287",
-      "league": "uefa.champions",
-      "date": "2026-12-08T20:00Z",
-      "timeConfirmed": true,
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "venue": "Stadio Diego Armando Maradona",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915287"
-    },
     {
       "id": "401915283",
       "league": "uefa.champions",
@@ -453,7 +299,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884704"
     },
     {
@@ -485,7 +333,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
     },
     {
@@ -649,7 +499,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884709"
     },
     {
@@ -664,7 +516,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884703"
     },
     {
@@ -679,7 +533,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884701"
     },
     {
@@ -694,7 +550,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884708"
     },
     {
@@ -772,7 +630,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876370"
     },
     {
@@ -837,7 +697,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884705"
     },
     {
@@ -869,7 +731,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876376"
     },
     {
@@ -884,7 +748,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876374"
     },
     {
@@ -899,7 +765,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876373"
     },
     {
@@ -914,7 +782,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876371"
     },
     {
@@ -1199,7 +1069,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "Paramount+"
+        "CBSSN"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401874766"
     },
@@ -1215,7 +1085,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876372"
     },
     {
@@ -1230,7 +1102,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884706"
     },
     {
@@ -1263,7 +1137,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876369"
     },
     {
@@ -1293,7 +1169,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884707"
     },
     {
@@ -1343,7 +1221,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884702"
     },
     {
@@ -1390,7 +1270,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "beIn Sports"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876368"
     },
     {
@@ -1509,6 +1391,36 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401892157"
+    },
+    {
+      "id": "401877526",
+      "league": "jpn.1",
+      "date": "2026-12-16T10:00Z",
+      "timeConfirmed": true,
+      "home": "Gamba Osaka",
+      "away": "Kashiwa Reysol",
+      "venue": "Suita City Football Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877526"
+    },
+    {
+      "id": "401877544",
+      "league": "jpn.1",
+      "date": "2026-12-16T10:00Z",
+      "timeConfirmed": true,
+      "home": "Kashima Antlers",
+      "away": "Machida Zelvia",
+      "venue": "Kashima Soccer Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877544"
     }
   ]
 }
