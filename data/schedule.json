@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T11:34:24.261Z",
-  "from": "2026-12-09",
-  "through": "2026-12-16",
+  "updatedAt": "2026-12-10T03:12:51.805Z",
+  "from": "2026-12-10",
+  "through": "2026-12-17",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,178 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401915283",
-      "league": "uefa.champions",
-      "date": "2026-12-09T17:45Z",
-      "timeConfirmed": true,
-      "home": "Real Betis",
-      "away": "Como",
-      "venue": "Estadio La Cartuja",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915283"
-    },
-    {
-      "id": "401915282",
-      "league": "uefa.champions",
-      "date": "2026-12-09T17:45Z",
-      "timeConfirmed": true,
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "venue": "Národny Futbalovy Stadión",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915282"
-    },
-    {
-      "id": "401882849",
-      "league": "esp.1",
-      "date": "2026-12-09T19:00Z",
-      "timeConfirmed": true,
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "venue": "Estadio de Vallecas",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882849"
-    },
-    {
-      "id": "401915367",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "venue": "Emirates Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915367"
-    },
-    {
-      "id": "401915368",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "Borussia Dortmund",
-      "away": "Internazionale",
-      "venue": "Signal Iduna Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915368"
-    },
-    {
-      "id": "401915281",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "LASK Linz",
-      "away": "Fenerbahce",
-      "venue": "Raiffeisen Arena (Linz)",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915281"
-    },
-    {
-      "id": "401915370",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "Lens",
-      "away": "Bodo/Glimt",
-      "venue": "Stade Bollaert-Delelis",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "CBSSN",
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915370"
-    },
-    {
-      "id": "401915369",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "Liverpool",
-      "away": "FC Porto",
-      "venue": "Anfield",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915369"
-    },
-    {
-      "id": "401915366",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "PSV Eindhoven",
-      "away": "Atlético Madrid",
-      "venue": "Philips Stadion",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915366"
-    },
-    {
-      "id": "401915365",
-      "league": "uefa.champions",
-      "date": "2026-12-09T20:00Z",
-      "timeConfirmed": true,
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "venue": "MHPArena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915365"
-    },
     {
       "id": "401938871",
       "league": "mex.1",
@@ -567,7 +395,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879206"
     },
     {
@@ -582,7 +412,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878744"
     },
     {
@@ -597,7 +429,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Tele"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878743"
     },
     {
@@ -664,7 +499,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "NBC",
+        "Tele"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878742"
     },
     {
@@ -731,9 +569,7 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [
-        "beIn Sports"
-      ],
+      "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876376"
     },
     {
@@ -748,9 +584,7 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [
-        "beIn Sports"
-      ],
+      "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876374"
     },
     {
@@ -765,9 +599,7 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [
-        "beIn Sports"
-      ],
+      "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876373"
     },
     {
@@ -1023,7 +855,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878746"
     },
     {
@@ -1038,7 +872,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878745"
     },
     {
@@ -1053,7 +889,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878741"
     },
     {
@@ -1069,7 +907,8 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "CBSSN"
+        "CBSSN",
+        "Paramount+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401874766"
     },
@@ -1137,9 +976,7 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [
-        "beIn Sports"
-      ],
+      "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401876369"
     },
     {
@@ -1154,7 +991,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879208"
     },
     {
@@ -1238,7 +1078,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879207"
     },
     {
@@ -1354,7 +1196,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879205"
     },
     {
