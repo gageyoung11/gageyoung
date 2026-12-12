@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T15:16:10.853Z",
-  "from": "2026-12-11",
-  "through": "2026-12-18",
+  "updatedAt": "2026-12-12T09:41:07.022Z",
+  "from": "2026-12-12",
+  "through": "2026-12-19",
   "leagues": [
     {
       "id": "eng.1",
@@ -67,126 +67,6 @@
   "failures": [],
   "matches": [
     {
-      "id": "401892128",
-      "league": "aus.1",
-      "date": "2026-12-11T08:40Z",
-      "timeConfirmed": true,
-      "home": "Adelaide United FC",
-      "away": "Macarthur FC",
-      "venue": "Hindmarsh Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "1",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892128"
-    },
-    {
-      "id": "401892127",
-      "league": "aus.1",
-      "date": "2026-12-11T10:45Z",
-      "timeConfirmed": true,
-      "home": "Perth Glory FC",
-      "away": "Melbourne City FC",
-      "venue": "HBF Park",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "1",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892127"
-    },
-    {
-      "id": "401884704",
-      "league": "ger.1",
-      "date": "2026-12-11T19:30Z",
-      "timeConfirmed": true,
-      "home": "Hamburg SV",
-      "away": "Schalke 04",
-      "venue": "Volksparkstadion",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884704"
-    },
-    {
-      "id": "401874775",
-      "league": "ita.1",
-      "date": "2026-12-11T19:45Z",
-      "timeConfirmed": true,
-      "home": "Udinese",
-      "away": "Frosinone",
-      "venue": "Stadio Friuli",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
-    },
-    {
-      "id": "401876375",
-      "league": "fra.1",
-      "date": "2026-12-11T19:45Z",
-      "timeConfirmed": true,
-      "home": "AJ Auxerre",
-      "away": "Toulouse",
-      "venue": "Stade de l'Abbé-Deschamps",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "beIn Sports"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876375"
-    },
-    {
-      "id": "401882773",
-      "league": "esp.1",
-      "date": "2026-12-11T20:00Z",
-      "timeConfirmed": true,
-      "home": "Elche",
-      "away": "Sevilla",
-      "venue": "Estadio Martínez Valero",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882773"
-    },
-    {
-      "id": "401892126",
-      "league": "aus.1",
-      "date": "2026-12-12T04:00Z",
-      "timeConfirmed": true,
-      "home": "Auckland FC",
-      "away": "Sydney FC",
-      "venue": "Go Media Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892126"
-    },
-    {
       "id": "401877495",
       "league": "jpn.1",
       "date": "2026-12-12T05:00Z",
@@ -194,10 +74,10 @@
       "home": "Cerezo Osaka",
       "away": "Machida Zelvia",
       "venue": "Yodoko Sakura Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877495"
     },
@@ -209,10 +89,10 @@
       "home": "Shimizu S-Pulse",
       "away": "Vissel Kobe",
       "venue": "IAI Stadium Nihondaira",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "2",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877519"
     },
@@ -224,10 +104,10 @@
       "home": "Central Coast Mariners FC",
       "away": "Brisbane Roar FC",
       "venue": "Central Coast Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN+"
       ],
@@ -241,9 +121,9 @@
       "home": "Gamba Osaka",
       "away": "Tokyo Verdy 1969",
       "venue": "Suita City Football Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877496"
@@ -256,9 +136,9 @@
       "home": "Melbourne Victory",
       "away": "Newcastle Jets",
       "venue": "Melbourne Rectangular Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Halftime",
+      "state": "in",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "ESPN+"
@@ -1132,7 +1012,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Tele"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401938872"
     },
     {
@@ -1384,6 +1266,440 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401892121"
+    },
+    {
+      "id": "401877502",
+      "league": "jpn.1",
+      "date": "2026-12-19T05:00Z",
+      "timeConfirmed": true,
+      "home": "Mito Hollyhock",
+      "away": "FC Tokyo",
+      "venue": "Kasamatsu Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877502"
+    },
+    {
+      "id": "401877499",
+      "league": "jpn.1",
+      "date": "2026-12-19T05:00Z",
+      "timeConfirmed": true,
+      "home": "Nagoya Grampus",
+      "away": "Sanfrecce Hiroshima",
+      "venue": "Paloma Mizuho Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877499"
+    },
+    {
+      "id": "401877492",
+      "league": "jpn.1",
+      "date": "2026-12-19T05:30Z",
+      "timeConfirmed": true,
+      "home": "Avispa Fukuoka",
+      "away": "Shimizu S-Pulse",
+      "venue": "Best Denki Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877492"
+    },
+    {
+      "id": "401877497",
+      "league": "jpn.1",
+      "date": "2026-12-19T05:30Z",
+      "timeConfirmed": true,
+      "home": "V-Varen Nagasaki",
+      "away": "Urawa Red Diamonds",
+      "venue": "PEACE STADIUM Connected by SoftBank",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877497"
+    },
+    {
+      "id": "401877503",
+      "league": "jpn.1",
+      "date": "2026-12-19T06:00Z",
+      "timeConfirmed": true,
+      "home": "Kashima Antlers",
+      "away": "Tokyo Verdy 1969",
+      "venue": "Japan National Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877503"
+    },
+    {
+      "id": "401877493",
+      "league": "jpn.1",
+      "date": "2026-12-19T06:00Z",
+      "timeConfirmed": true,
+      "home": "Vissel Kobe",
+      "away": "Yokohama F. Marinos",
+      "venue": "Kobe Wing Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877493"
+    },
+    {
+      "id": "401892120",
+      "league": "aus.1",
+      "date": "2026-12-19T06:00Z",
+      "timeConfirmed": true,
+      "home": "Brisbane Roar FC",
+      "away": "Western Sydney Wanderers FC",
+      "venue": "Dolphin Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892120"
+    },
+    {
+      "id": "401877494",
+      "league": "jpn.1",
+      "date": "2026-12-19T07:00Z",
+      "timeConfirmed": true,
+      "home": "Gamba Osaka",
+      "away": "Machida Zelvia",
+      "venue": "Suita City Football Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877494"
+    },
+    {
+      "id": "401877500",
+      "league": "jpn.1",
+      "date": "2026-12-19T07:00Z",
+      "timeConfirmed": true,
+      "home": "Kawasaki Frontale",
+      "away": "Kashiwa Reysol",
+      "venue": "Uvance Todoroki Stadium by Fujitsu",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401877500"
+    },
+    {
+      "id": "401892119",
+      "league": "aus.1",
+      "date": "2026-12-19T08:40Z",
+      "timeConfirmed": true,
+      "home": "Melbourne City FC",
+      "away": "Melbourne Victory",
+      "venue": "Melbourne Rectangular Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892119"
+    },
+    {
+      "id": "401879203",
+      "league": "eng.1",
+      "date": "2026-12-19T12:30Z",
+      "timeConfirmed": true,
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "venue": "Gtech Community Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879203"
+    },
+    {
+      "id": "401882758",
+      "league": "esp.1",
+      "date": "2026-12-19T13:00Z",
+      "timeConfirmed": true,
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "venue": "Ramón Sánchez Pizjuán Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882758"
+    },
+    {
+      "id": "401874973",
+      "league": "ita.1",
+      "date": "2026-12-19T14:00Z",
+      "timeConfirmed": true,
+      "home": "Sassuolo",
+      "away": "Parma",
+      "venue": "Mapei Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874973"
+    },
+    {
+      "id": "401884698",
+      "league": "ger.1",
+      "date": "2026-12-19T14:30Z",
+      "timeConfirmed": true,
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "venue": "BayArena",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Fandango"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884698"
+    },
+    {
+      "id": "401884696",
+      "league": "ger.1",
+      "date": "2026-12-19T14:30Z",
+      "timeConfirmed": true,
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "venue": "WWK Arena",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884696"
+    },
+    {
+      "id": "401884695",
+      "league": "ger.1",
+      "date": "2026-12-19T14:30Z",
+      "timeConfirmed": true,
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "venue": "MEWA ARENA",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Fandango"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884695"
+    },
+    {
+      "id": "401884692",
+      "league": "ger.1",
+      "date": "2026-12-19T14:30Z",
+      "timeConfirmed": true,
+      "home": "SV Elversberg",
+      "away": "Hamburg SV",
+      "venue": "URSAPHARM-Arena an der Kaiserlinde",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Fandango"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884692"
+    },
+    {
+      "id": "401878740",
+      "league": "eng.1",
+      "date": "2026-12-19T15:00Z",
+      "timeConfirmed": true,
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "venue": "Vitality Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878740"
+    },
+    {
+      "id": "401879201",
+      "league": "eng.1",
+      "date": "2026-12-19T15:00Z",
+      "timeConfirmed": true,
+      "home": "Leeds United",
+      "away": "Fulham",
+      "venue": "Elland Road",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879201"
+    },
+    {
+      "id": "401879199",
+      "league": "eng.1",
+      "date": "2026-12-19T15:00Z",
+      "timeConfirmed": true,
+      "home": "Manchester City",
+      "away": "Hull City",
+      "venue": "Etihad Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879199"
+    },
+    {
+      "id": "401882757",
+      "league": "esp.1",
+      "date": "2026-12-19T15:15Z",
+      "timeConfirmed": true,
+      "home": "Valencia",
+      "away": "Espanyol",
+      "venue": "Mestalla Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882757"
+    },
+    {
+      "id": "401875044",
+      "league": "ita.1",
+      "date": "2026-12-19T17:00Z",
+      "timeConfirmed": true,
+      "home": "AC Milan",
+      "away": "Como",
+      "venue": "San Siro",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875044"
+    },
+    {
+      "id": "401879200",
+      "league": "eng.1",
+      "date": "2026-12-19T17:30Z",
+      "timeConfirmed": true,
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "venue": "Anfield",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879200"
+    },
+    {
+      "id": "401882760",
+      "league": "esp.1",
+      "date": "2026-12-19T17:30Z",
+      "timeConfirmed": true,
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "venue": "El Sadar",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882760"
+    },
+    {
+      "id": "401884699",
+      "league": "ger.1",
+      "date": "2026-12-19T17:30Z",
+      "timeConfirmed": true,
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "venue": "Red Bull Arena",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Fandango"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884699"
+    },
+    {
+      "id": "401874813",
+      "league": "ita.1",
+      "date": "2026-12-19T19:45Z",
+      "timeConfirmed": true,
+      "home": "AS Roma",
+      "away": "Juventus",
+      "venue": "Olimpico",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874813"
+    },
+    {
+      "id": "401882762",
+      "league": "esp.1",
+      "date": "2026-12-19T20:00Z",
+      "timeConfirmed": true,
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "venue": "Spotify Camp Nou",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882762"
     }
   ]
 }
