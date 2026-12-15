@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T14:19:30.421Z",
-  "from": "2026-12-14",
-  "through": "2026-12-21",
+  "updatedAt": "2026-12-15T14:00:38.730Z",
+  "from": "2026-12-15",
+  "through": "2026-12-22",
   "leagues": [
     {
       "id": "eng.1",
@@ -67,76 +67,6 @@
   "failures": [],
   "matches": [
     {
-      "id": "401875032",
-      "league": "ita.1",
-      "date": "2026-12-14T17:30Z",
-      "timeConfirmed": true,
-      "home": "Atalanta",
-      "away": "Genoa",
-      "venue": "New Balance Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401875032"
-    },
-    {
-      "id": "401874783",
-      "league": "ita.1",
-      "date": "2026-12-14T19:45Z",
-      "timeConfirmed": true,
-      "home": "Juventus",
-      "away": "Monza",
-      "venue": "Allianz Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874783"
-    },
-    {
-      "id": "401879205",
-      "league": "eng.1",
-      "date": "2026-12-14T20:00Z",
-      "timeConfirmed": true,
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "venue": "The MKM Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net",
-        "Universo"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879205"
-    },
-    {
-      "id": "401882772",
-      "league": "esp.1",
-      "date": "2026-12-14T20:00Z",
-      "timeConfirmed": true,
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "venue": "RCDE Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882772"
-    },
-    {
       "id": "401892157",
       "league": "aus.1",
       "date": "2026-12-15T08:30Z",
@@ -144,10 +74,10 @@
       "home": "Adelaide United FC",
       "away": "Brisbane Roar FC",
       "venue": "Hindmarsh Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN+"
       ],
@@ -694,6 +624,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882760"
