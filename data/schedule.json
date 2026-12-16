@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T14:00:38.730Z",
-  "from": "2026-12-15",
-  "through": "2026-12-22",
+  "updatedAt": "2026-12-16T08:38:45.538Z",
+  "from": "2026-12-16",
+  "through": "2026-12-23",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,23 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892157",
-      "league": "aus.1",
-      "date": "2026-12-15T08:30Z",
-      "timeConfirmed": true,
-      "home": "Adelaide United FC",
-      "away": "Brisbane Roar FC",
-      "venue": "Hindmarsh Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "1",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892157"
-    },
     {
       "id": "401877526",
       "league": "jpn.1",
@@ -412,7 +395,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879203"
     },
     {
@@ -479,7 +465,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Fandango"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884696"
     },
     {
@@ -528,7 +516,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878740"
     },
     {
@@ -543,7 +533,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879201"
     },
     {
@@ -558,7 +551,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879199"
     },
     {
@@ -608,7 +603,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "NBC",
+        "Tele"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879200"
     },
     {
@@ -642,7 +640,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "Fandango"
+        "USA Net"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884699"
     },
@@ -684,7 +682,7 @@
     {
       "id": "401892118",
       "league": "aus.1",
-      "date": "2026-12-20T06:00Z",
+      "date": "2026-12-20T08:00Z",
       "timeConfirmed": true,
       "home": "Adelaide United FC",
       "away": "Newcastle Jets",
@@ -745,7 +743,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878739"
     },
     {
@@ -760,7 +761,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879198"
     },
     {
@@ -775,7 +778,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878738"
     },
     {
@@ -859,7 +864,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "NBC",
+        "Tele"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879204"
     },
     {
@@ -1012,7 +1020,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879202"
     },
     {
