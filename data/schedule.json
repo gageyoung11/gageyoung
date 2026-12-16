@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:38:45.538Z",
+  "updatedAt": "2026-12-16T21:09:19.129Z",
   "from": "2026-12-16",
   "through": "2026-12-23",
   "leagues": [
@@ -74,9 +74,9 @@
       "home": "Gamba Osaka",
       "away": "Kashiwa Reysol",
       "venue": "Suita City Football Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877526"
@@ -89,9 +89,9 @@
       "home": "Kashima Antlers",
       "away": "Machida Zelvia",
       "venue": "Kashima Soccer Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401877544"
@@ -592,24 +592,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401875044"
     },
     {
-      "id": "401879200",
-      "league": "eng.1",
-      "date": "2026-12-19T17:30Z",
-      "timeConfirmed": true,
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "venue": "Anfield",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "NBC",
-        "Tele"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879200"
-    },
-    {
       "id": "401882760",
       "league": "esp.1",
       "date": "2026-12-19T17:30Z",
@@ -643,6 +625,24 @@
         "USA Net"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401884699"
+    },
+    {
+      "id": "401879200",
+      "league": "eng.1",
+      "date": "2026-12-19T17:30Z",
+      "timeConfirmed": true,
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "venue": "Anfield",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "NBC",
+        "Tele"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879200"
     },
     {
       "id": "401874813",
