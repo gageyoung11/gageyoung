@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:30:20.237Z",
+  "updatedAt": "2026-12-18T12:54:33.750Z",
   "from": "2026-12-18",
   "through": "2026-12-25",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Sydney FC",
       "away": "Perth Glory FC",
       "venue": "Allianz Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN+"
       ],
