@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:21:26.650Z",
+  "updatedAt": "2026-12-19T21:25:09.384Z",
   "from": "2026-12-19",
   "through": "2026-12-26",
   "leagues": [
@@ -228,10 +228,10 @@
       "home": "Brentford",
       "away": "Newcastle United",
       "venue": "Gtech Community Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "4",
       "broadcasters": [
         "USA Net",
         "Universo"
@@ -246,9 +246,9 @@
       "home": "Sevilla",
       "away": "Racing Santander",
       "venue": "Ramón Sánchez Pizjuán Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
       "awayScore": "0",
       "broadcasters": [
         "ESPN Deportes",
@@ -264,10 +264,10 @@
       "home": "Sassuolo",
       "away": "Parma",
       "venue": "Mapei Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
+      "awayScore": "1",
       "broadcasters": [
         "Paramount+"
       ],
@@ -281,10 +281,10 @@
       "home": "Bayer Leverkusen",
       "away": "Eintracht Frankfurt",
       "venue": "BayArena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -298,10 +298,10 @@
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
       "venue": "WWK Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "2",
       "broadcasters": [
         "Fandango"
       ],
@@ -315,10 +315,10 @@
       "home": "Mainz",
       "away": "FC Cologne",
       "venue": "MEWA ARENA",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "2",
       "broadcasters": [
         "Fandango"
       ],
@@ -332,10 +332,10 @@
       "home": "SV Elversberg",
       "away": "Hamburg SV",
       "venue": "URSAPHARM-Arena an der Kaiserlinde",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -349,10 +349,10 @@
       "home": "AFC Bournemouth",
       "away": "Coventry City",
       "venue": "Vitality Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "Peacock"
       ],
@@ -366,9 +366,9 @@
       "home": "Leeds United",
       "away": "Fulham",
       "venue": "Elland Road",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
       "awayScore": "0",
       "broadcasters": [
         "USA Net",
@@ -384,10 +384,10 @@
       "home": "Manchester City",
       "away": "Hull City",
       "venue": "Etihad Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Peacock"
       ],
@@ -401,10 +401,10 @@
       "home": "Valencia",
       "away": "Espanyol",
       "venue": "Mestalla Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -419,10 +419,10 @@
       "home": "AC Milan",
       "away": "Como",
       "venue": "San Siro",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "Paramount+"
       ],
@@ -436,10 +436,10 @@
       "home": "Liverpool",
       "away": "Tottenham Hotspur",
       "venue": "Anfield",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "NBC",
         "Tele"
@@ -454,10 +454,10 @@
       "home": "Osasuna",
       "away": "Villarreal",
       "venue": "El Sadar",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "3",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -472,9 +472,9 @@
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
       "venue": "Red Bull Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "USA Net"
@@ -489,10 +489,10 @@
       "home": "AS Roma",
       "away": "Juventus",
       "venue": "Olimpico",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Second Half",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "3",
       "broadcasters": [
         "Paramount+"
       ],
@@ -506,9 +506,9 @@
       "home": "Barcelona",
       "away": "Real Sociedad",
       "venue": "Spotify Camp Nou",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Second Half",
+      "state": "in",
+      "homeScore": "3",
       "awayScore": "0",
       "broadcasters": [
         "ESPN Deportes",
