@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:11:19.817Z",
+  "updatedAt": "2026-12-20T12:28:13.025Z",
   "from": "2026-12-20",
   "through": "2026-12-27",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Adelaide United FC",
       "away": "Newcastle Jets",
       "venue": "Hindmarsh Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN+"
       ],
@@ -91,9 +91,9 @@
       "home": "Fiorentina",
       "away": "Bologna",
       "venue": "Stadio Artemio Franchi",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Halftime",
+      "state": "in",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "Paramount+"
