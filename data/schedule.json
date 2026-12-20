@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:28:13.025Z",
+  "updatedAt": "2026-12-20T21:42:09.034Z",
   "from": "2026-12-20",
   "through": "2026-12-27",
   "leagues": [
@@ -91,10 +91,10 @@
       "home": "Fiorentina",
       "away": "Bologna",
       "venue": "Stadio Artemio Franchi",
-      "status": "Halftime",
-      "state": "in",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "1",
-      "awayScore": "0",
+      "awayScore": "3",
       "broadcasters": [
         "Paramount+"
       ],
@@ -108,10 +108,10 @@
       "home": "Rayo Vallecano",
       "away": "Málaga",
       "venue": "Estadio de Vallecas",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -126,9 +126,9 @@
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
       "venue": "American Express Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
       "awayScore": "0",
       "broadcasters": [
         "USA Net",
@@ -144,10 +144,10 @@
       "home": "Nottingham Forest",
       "away": "Everton",
       "venue": "The City Ground",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Peacock"
       ],
@@ -161,10 +161,10 @@
       "home": "Sunderland",
       "away": "Crystal Palace",
       "venue": "Stadium of Light",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "2",
       "broadcasters": [
         "Peacock"
       ],
@@ -178,9 +178,9 @@
       "home": "Torino",
       "away": "Cagliari",
       "venue": "Stadio Olimpico Grande Torino",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "Paramount+"
@@ -195,10 +195,10 @@
       "home": "Venezia",
       "away": "Monza",
       "venue": "Stadio Pier Luigi Penzo",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "Paramount+"
       ],
@@ -212,10 +212,10 @@
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "venue": "Europa-Park Stadion",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -229,10 +229,10 @@
       "home": "Celta Vigo",
       "away": "Atlético Madrid",
       "venue": "Balaidos",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
@@ -247,10 +247,10 @@
       "home": "Arsenal",
       "away": "Manchester United",
       "venue": "Emirates Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "2",
       "broadcasters": [
         "NBC",
         "Tele"
@@ -265,10 +265,10 @@
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
       "venue": "Stadion An der Alten Försterei",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "5",
       "broadcasters": [
         "Fandango"
       ],
@@ -282,10 +282,10 @@
       "home": "Genoa",
       "away": "Udinese",
       "venue": "Stadio Luigi Ferraris",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "Paramount+"
       ],
@@ -299,9 +299,9 @@
       "home": "Alavés",
       "away": "Elche",
       "venue": "Mendizorrotza",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "ESPN Deportes",
@@ -317,9 +317,9 @@
       "home": "Getafe",
       "away": "Levante",
       "venue": "Estadio Coliseum",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "ESPN+"
@@ -334,10 +334,10 @@
       "home": "Schalke 04",
       "away": "Borussia Mönchengladbach",
       "venue": "Veltins Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "1",
       "broadcasters": [
         "Fandango"
       ],
@@ -351,10 +351,10 @@
       "home": "Atalanta",
       "away": "Napoli",
       "venue": "New Balance Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "2",
       "broadcasters": [
         "Paramount+"
       ],
@@ -368,10 +368,10 @@
       "home": "Deportivo",
       "away": "Real Madrid",
       "venue": "Riazor",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Second Half",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "3",
       "broadcasters": [
         "ESPN Deportes",
         "ESPN+"
