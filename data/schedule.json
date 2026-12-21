@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T21:42:09.034Z",
-  "from": "2026-12-20",
-  "through": "2026-12-27",
+  "updatedAt": "2026-12-21T05:48:09.116Z",
+  "from": "2026-12-21",
+  "through": "2026-12-28",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,318 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892118",
-      "league": "aus.1",
-      "date": "2026-12-20T08:00Z",
-      "timeConfirmed": true,
-      "home": "Adelaide United FC",
-      "away": "Newcastle Jets",
-      "venue": "Hindmarsh Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "1",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892118"
-    },
-    {
-      "id": "401874836",
-      "league": "ita.1",
-      "date": "2026-12-20T11:30Z",
-      "timeConfirmed": true,
-      "home": "Fiorentina",
-      "away": "Bologna",
-      "venue": "Stadio Artemio Franchi",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "3",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874836"
-    },
-    {
-      "id": "401882759",
-      "league": "esp.1",
-      "date": "2026-12-20T13:00Z",
-      "timeConfirmed": true,
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "venue": "Estadio de Vallecas",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "3",
-      "awayScore": "2",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882759"
-    },
-    {
-      "id": "401878739",
-      "league": "eng.1",
-      "date": "2026-12-20T14:00Z",
-      "timeConfirmed": true,
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "venue": "American Express Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "4",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net",
-        "Universo"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878739"
-    },
-    {
-      "id": "401879198",
-      "league": "eng.1",
-      "date": "2026-12-20T14:00Z",
-      "timeConfirmed": true,
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "venue": "The City Ground",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "1",
-      "broadcasters": [
-        "Peacock"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879198"
-    },
-    {
-      "id": "401878738",
-      "league": "eng.1",
-      "date": "2026-12-20T14:00Z",
-      "timeConfirmed": true,
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "venue": "Stadium of Light",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "2",
-      "broadcasters": [
-        "Peacock"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878738"
-    },
-    {
-      "id": "401874785",
-      "league": "ita.1",
-      "date": "2026-12-20T14:00Z",
-      "timeConfirmed": true,
-      "home": "Torino",
-      "away": "Cagliari",
-      "venue": "Stadio Olimpico Grande Torino",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "0",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874785"
-    },
-    {
-      "id": "401875118",
-      "league": "ita.1",
-      "date": "2026-12-20T14:00Z",
-      "timeConfirmed": true,
-      "home": "Venezia",
-      "away": "Monza",
-      "venue": "Stadio Pier Luigi Penzo",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "2",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401875118"
-    },
-    {
-      "id": "401884697",
-      "league": "ger.1",
-      "date": "2026-12-20T14:30Z",
-      "timeConfirmed": true,
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "venue": "Europa-Park Stadion",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "1",
-      "broadcasters": [
-        "Fandango"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884697"
-    },
-    {
-      "id": "401882764",
-      "league": "esp.1",
-      "date": "2026-12-20T15:15Z",
-      "timeConfirmed": true,
-      "home": "Celta Vigo",
-      "away": "Atlético Madrid",
-      "venue": "Balaidos",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "2",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882764"
-    },
-    {
-      "id": "401879204",
-      "league": "eng.1",
-      "date": "2026-12-20T16:30Z",
-      "timeConfirmed": true,
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "venue": "Emirates Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "3",
-      "awayScore": "2",
-      "broadcasters": [
-        "NBC",
-        "Tele"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879204"
-    },
-    {
-      "id": "401884694",
-      "league": "ger.1",
-      "date": "2026-12-20T16:30Z",
-      "timeConfirmed": true,
-      "home": "1. FC Union Berlin",
-      "away": "TSG Hoffenheim",
-      "venue": "Stadion An der Alten Försterei",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "5",
-      "broadcasters": [
-        "Fandango"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884694"
-    },
-    {
-      "id": "401875045",
-      "league": "ita.1",
-      "date": "2026-12-20T17:00Z",
-      "timeConfirmed": true,
-      "home": "Genoa",
-      "away": "Udinese",
-      "venue": "Stadio Luigi Ferraris",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "0",
-      "awayScore": "2",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401875045"
-    },
-    {
-      "id": "401882766",
-      "league": "esp.1",
-      "date": "2026-12-20T17:30Z",
-      "timeConfirmed": true,
-      "home": "Alavés",
-      "away": "Elche",
-      "venue": "Mendizorrotza",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882766"
-    },
-    {
-      "id": "401882761",
-      "league": "esp.1",
-      "date": "2026-12-20T17:30Z",
-      "timeConfirmed": true,
-      "home": "Getafe",
-      "away": "Levante",
-      "venue": "Estadio Coliseum",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882761"
-    },
-    {
-      "id": "401884693",
-      "league": "ger.1",
-      "date": "2026-12-20T18:30Z",
-      "timeConfirmed": true,
-      "home": "Schalke 04",
-      "away": "Borussia Mönchengladbach",
-      "venue": "Veltins Arena",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "1",
-      "broadcasters": [
-        "Fandango"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884693"
-    },
-    {
-      "id": "401874777",
-      "league": "ita.1",
-      "date": "2026-12-20T19:45Z",
-      "timeConfirmed": true,
-      "home": "Atalanta",
-      "away": "Napoli",
-      "venue": "New Balance Arena",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "2",
-      "broadcasters": [
-        "Paramount+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874777"
-    },
-    {
-      "id": "401882763",
-      "league": "esp.1",
-      "date": "2026-12-20T20:00Z",
-      "timeConfirmed": true,
-      "home": "Deportivo",
-      "away": "Real Madrid",
-      "venue": "Riazor",
-      "status": "Second Half",
-      "state": "in",
-      "homeScore": "0",
-      "awayScore": "3",
-      "broadcasters": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882763"
-    },
     {
       "id": "401892117",
       "league": "aus.1",
@@ -630,6 +318,23 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878735"
+    },
+    {
+      "id": "401892113",
+      "league": "aus.1",
+      "date": "2026-12-28T08:00Z",
+      "timeConfirmed": true,
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "venue": "Allianz Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892113"
     }
   ]
 }
