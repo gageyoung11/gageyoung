@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:48:09.116Z",
+  "updatedAt": "2026-12-21T15:36:44.601Z",
   "from": "2026-12-21",
   "through": "2026-12-28",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Macarthur FC",
       "away": "Central Coast Mariners FC",
       "venue": "Campbelltown Sports Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "3",
       "broadcasters": [
         "ESPN+"
       ],
