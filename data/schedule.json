@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T15:36:44.601Z",
-  "from": "2026-12-21",
-  "through": "2026-12-28",
+  "updatedAt": "2026-12-22T00:43:06.714Z",
+  "from": "2026-12-22",
+  "through": "2026-12-29",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,58 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892117",
-      "league": "aus.1",
-      "date": "2026-12-21T08:00Z",
-      "timeConfirmed": true,
-      "home": "Macarthur FC",
-      "away": "Central Coast Mariners FC",
-      "venue": "Campbelltown Sports Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "3",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892117"
-    },
-    {
-      "id": "401879202",
-      "league": "eng.1",
-      "date": "2026-12-21T20:00Z",
-      "timeConfirmed": true,
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "venue": "Stamford Bridge",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net",
-        "Universo"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879202"
-    },
-    {
-      "id": "401882765",
-      "league": "esp.1",
-      "date": "2026-12-21T20:00Z",
-      "timeConfirmed": true,
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "venue": "San Mamés",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882765"
-    },
     {
       "id": "401892116",
       "league": "aus.1",
@@ -335,6 +283,68 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401892113"
+    },
+    {
+      "id": "401892112",
+      "league": "aus.1",
+      "date": "2026-12-29T08:00Z",
+      "timeConfirmed": true,
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "venue": "Melbourne Rectangular Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892112"
+    },
+    {
+      "id": "401879190",
+      "league": "eng.1",
+      "date": "2026-12-29T19:30Z",
+      "timeConfirmed": true,
+      "home": "Hull City",
+      "away": "Leeds United",
+      "venue": "The MKM Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879190"
+    },
+    {
+      "id": "401879186",
+      "league": "eng.1",
+      "date": "2026-12-29T19:30Z",
+      "timeConfirmed": true,
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "venue": "Tottenham Hotspur Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879186"
+    },
+    {
+      "id": "401879192",
+      "league": "eng.1",
+      "date": "2026-12-29T20:15Z",
+      "timeConfirmed": true,
+      "home": "Everton",
+      "away": "Manchester City",
+      "venue": "Hill Dickinson Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879192"
     }
   ]
 }
