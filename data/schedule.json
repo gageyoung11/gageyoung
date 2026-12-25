@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T23:00:11.614Z",
-  "from": "2026-12-24",
-  "through": "2026-12-31",
+  "updatedAt": "2026-12-25T06:14:37.453Z",
+  "from": "2026-12-25",
+  "through": "2027-01-01",
   "leagues": [
     {
       "id": "eng.1",
@@ -541,6 +541,55 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401892109"
+    },
+    {
+      "id": "401892108",
+      "league": "aus.1",
+      "date": "2027-01-01T08:00Z",
+      "timeConfirmed": true,
+      "home": "Western Sydney Wanderers FC",
+      "away": "Macarthur FC",
+      "venue": "CommBank Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892108"
+    },
+    {
+      "id": "401879182",
+      "league": "eng.1",
+      "date": "2027-01-01T20:00Z",
+      "timeConfirmed": true,
+      "home": "Leeds United",
+      "away": "Everton",
+      "venue": "Elland Road",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879182"
+    },
+    {
+      "id": "401892107",
+      "league": "aus.1",
+      "date": "2027-01-02T04:00Z",
+      "timeConfirmed": true,
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "venue": "Sky Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892107"
     }
   ]
 }
