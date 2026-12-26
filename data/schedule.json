@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:02:04.621Z",
+  "updatedAt": "2026-12-26T13:17:23.615Z",
   "from": "2026-12-26",
   "through": "2027-01-02",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Western Sydney Wanderers FC",
       "away": "Newcastle Jets",
       "venue": "CommBank Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "4",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN+"
       ],
@@ -91,9 +91,9 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "venue": "Villa Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "First Half",
+      "state": "in",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "Universo",
