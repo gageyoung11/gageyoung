@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:17:23.615Z",
+  "updatedAt": "2026-12-26T21:56:54.411Z",
   "from": "2026-12-26",
   "through": "2027-01-02",
   "leagues": [
@@ -91,8 +91,8 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "venue": "Villa Park",
-      "status": "First Half",
-      "state": "in",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
@@ -109,10 +109,10 @@
       "home": "Everton",
       "away": "Sunderland",
       "venue": "Hill Dickinson Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "USA Net",
         "Universo"
@@ -127,10 +127,10 @@
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
       "venue": "Craven Cottage",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "4",
       "broadcasters": [
         "Peacock"
       ],
@@ -144,8 +144,8 @@
       "home": "Ipswich Town",
       "away": "Brentford",
       "venue": "Portman Road",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
@@ -161,9 +161,9 @@
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
       "venue": "Tottenham Hotspur Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "Peacock"
@@ -178,10 +178,10 @@
       "home": "Hull City",
       "away": "Liverpool",
       "venue": "The MKM Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "NBC",
         "Universo",
@@ -197,10 +197,10 @@
       "home": "Newcastle United",
       "away": "Manchester City",
       "venue": "St. James' Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Second Half",
+      "state": "in",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "NBC",
         "Tele",
