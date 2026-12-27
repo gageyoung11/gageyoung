@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:28:10.616Z",
+  "updatedAt": "2026-12-27T22:22:42.028Z",
   "from": "2026-12-27",
   "through": "2027-01-03",
   "leagues": [
@@ -108,10 +108,10 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "venue": "Coventry Building Society Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "3",
       "broadcasters": [
         "USA Net",
         "Tele"
@@ -126,9 +126,9 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "venue": "Old Trafford",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "USA Net",
@@ -144,10 +144,10 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "venue": "Selhurst Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "NBC",
         "Tele"
@@ -303,7 +303,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879191"
     },
     {
@@ -318,7 +320,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879188"
     },
     {
@@ -333,7 +337,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879187"
     },
     {
@@ -348,7 +354,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879194"
     },
     {
@@ -363,7 +372,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879189"
     },
     {
