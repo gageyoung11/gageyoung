@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:53:27.875Z",
+  "updatedAt": "2026-12-27T13:28:10.616Z",
   "from": "2026-12-27",
   "through": "2027-01-03",
   "leagues": [
@@ -74,9 +74,9 @@
       "home": "Melbourne City FC",
       "away": "Auckland FC",
       "venue": "Melbourne Rectangular Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
       "awayScore": "0",
       "broadcasters": [
         "ESPN+"
@@ -91,9 +91,9 @@
       "home": "Adelaide United FC",
       "away": "Central Coast Mariners FC",
       "venue": "Hindmarsh Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
       "awayScore": "0",
       "broadcasters": [
         "ESPN+"
