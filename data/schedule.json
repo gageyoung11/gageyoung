@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T22:22:42.028Z",
-  "from": "2026-12-27",
-  "through": "2027-01-03",
+  "updatedAt": "2026-12-28T06:47:51.252Z",
+  "from": "2026-12-28",
+  "through": "2027-01-04",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,94 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892115",
-      "league": "aus.1",
-      "date": "2026-12-27T07:00Z",
-      "timeConfirmed": true,
-      "home": "Melbourne City FC",
-      "away": "Auckland FC",
-      "venue": "Melbourne Rectangular Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "3",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892115"
-    },
-    {
-      "id": "401892114",
-      "league": "aus.1",
-      "date": "2026-12-27T09:00Z",
-      "timeConfirmed": true,
-      "home": "Adelaide United FC",
-      "away": "Central Coast Mariners FC",
-      "venue": "Hindmarsh Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "3",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892114"
-    },
-    {
-      "id": "401878736",
-      "league": "eng.1",
-      "date": "2026-12-27T14:00Z",
-      "timeConfirmed": true,
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "venue": "Coventry Building Society Arena",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "3",
-      "broadcasters": [
-        "USA Net",
-        "Tele"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878736"
-    },
-    {
-      "id": "401879195",
-      "league": "eng.1",
-      "date": "2026-12-27T16:30Z",
-      "timeConfirmed": true,
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "venue": "Old Trafford",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net",
-        "Tele"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879195"
-    },
-    {
-      "id": "401878735",
-      "league": "eng.1",
-      "date": "2026-12-27T19:00Z",
-      "timeConfirmed": true,
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "venue": "Selhurst Park",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "1",
-      "broadcasters": [
-        "NBC",
-        "Tele"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878735"
-    },
     {
       "id": "401892113",
       "league": "aus.1",
@@ -1093,6 +1005,24 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882755"
+    },
+    {
+      "id": "401882756",
+      "league": "esp.1",
+      "date": "2027-01-04T20:00Z",
+      "timeConfirmed": true,
+      "home": "Real Betis",
+      "away": "Alavés",
+      "venue": "Estadio La Cartuja",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882756"
     }
   ]
 }
