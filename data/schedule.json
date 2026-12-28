@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:47:51.252Z",
+  "updatedAt": "2026-12-28T22:34:50.331Z",
   "from": "2026-12-28",
   "through": "2027-01-04",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Sydney FC",
       "away": "Macarthur FC",
       "venue": "Allianz Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN+"
       ],
@@ -626,7 +626,6 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882748"
@@ -661,6 +660,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882754"
