@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:16:24.878Z",
+  "updatedAt": "2026-12-29T20:03:11.866Z",
   "from": "2026-12-29",
   "through": "2027-01-05",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Melbourne Victory",
       "away": "Wellington Phoenix",
       "venue": "Melbourne Rectangular Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "ESPN+"
       ],
@@ -91,10 +91,10 @@
       "home": "Hull City",
       "away": "Leeds United",
       "venue": "The MKM Stadium",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "In Progress",
+      "state": "in",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "1",
       "broadcasters": [
         "Peacock"
       ],
@@ -108,9 +108,9 @@
       "home": "Tottenham Hotspur",
       "away": "Brighton & Hove Albion",
       "venue": "Tottenham Hotspur Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "First Half",
+      "state": "in",
+      "homeScore": "1",
       "awayScore": "0",
       "broadcasters": [
         "Peacock"
