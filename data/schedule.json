@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T22:34:50.331Z",
-  "from": "2026-12-28",
-  "through": "2027-01-04",
+  "updatedAt": "2026-12-29T07:16:24.878Z",
+  "from": "2026-12-29",
+  "through": "2027-01-05",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,23 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892113",
-      "league": "aus.1",
-      "date": "2026-12-28T08:00Z",
-      "timeConfirmed": true,
-      "home": "Sydney FC",
-      "away": "Macarthur FC",
-      "venue": "Allianz Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "1",
-      "awayScore": "1",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892113"
-    },
     {
       "id": "401892112",
       "league": "aus.1",
@@ -1023,6 +1006,132 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882756"
+    },
+    {
+      "id": "401875126",
+      "league": "ita.1",
+      "date": "2027-01-05T17:30Z",
+      "timeConfirmed": true,
+      "home": "Genoa",
+      "away": "Monza",
+      "venue": "Stadio Luigi Ferraris",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875126"
+    },
+    {
+      "id": "401875099",
+      "league": "ita.1",
+      "date": "2027-01-05T17:30Z",
+      "timeConfirmed": true,
+      "home": "Venezia",
+      "away": "AS Roma",
+      "venue": "Stadio Pier Luigi Penzo",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875099"
+    },
+    {
+      "id": "401879177",
+      "league": "eng.1",
+      "date": "2027-01-05T19:30Z",
+      "timeConfirmed": true,
+      "home": "Arsenal",
+      "away": "Brentford",
+      "venue": "Emirates Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879177"
+    },
+    {
+      "id": "401879176",
+      "league": "eng.1",
+      "date": "2027-01-05T19:30Z",
+      "timeConfirmed": true,
+      "home": "Brighton & Hove Albion",
+      "away": "AFC Bournemouth",
+      "venue": "American Express Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879176"
+    },
+    {
+      "id": "401879174",
+      "league": "eng.1",
+      "date": "2027-01-05T19:30Z",
+      "timeConfirmed": true,
+      "home": "Everton",
+      "away": "Aston Villa",
+      "venue": "Hill Dickinson Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879174"
+    },
+    {
+      "id": "401879169",
+      "league": "eng.1",
+      "date": "2027-01-05T19:30Z",
+      "timeConfirmed": true,
+      "home": "Nottingham Forest",
+      "away": "Hull City",
+      "venue": "The City Ground",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879169"
+    },
+    {
+      "id": "401875034",
+      "league": "ita.1",
+      "date": "2027-01-05T19:45Z",
+      "timeConfirmed": true,
+      "home": "AC Milan",
+      "away": "Fiorentina",
+      "venue": "San Siro",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875034"
+    },
+    {
+      "id": "401878727",
+      "league": "eng.1",
+      "date": "2027-01-05T20:15Z",
+      "timeConfirmed": true,
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "venue": "Stadium of Light",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878727"
     }
   ]
 }
