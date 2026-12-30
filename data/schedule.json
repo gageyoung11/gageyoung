@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:40:17.101Z",
+  "updatedAt": "2026-12-30T23:33:15.999Z",
   "from": "2026-12-30",
   "through": "2027-01-06",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Brisbane Roar FC",
       "away": "Perth Glory FC",
       "venue": "Dolphin Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "3",
       "broadcasters": [
         "ESPN+"
       ],
@@ -91,10 +91,10 @@
       "home": "Coventry City",
       "away": "Brentford",
       "venue": "Coventry Building Society Arena",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "3",
       "broadcasters": [
         "Peacock"
       ],
@@ -108,10 +108,10 @@
       "home": "Crystal Palace",
       "away": "AFC Bournemouth",
       "venue": "Selhurst Park",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "2",
       "broadcasters": [
         "Peacock"
       ],
@@ -125,10 +125,10 @@
       "home": "Fulham",
       "away": "Arsenal",
       "venue": "Craven Cottage",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "1",
+      "awayScore": "2",
       "broadcasters": [
         "Peacock"
       ],
@@ -142,9 +142,9 @@
       "home": "Manchester United",
       "away": "Sunderland",
       "venue": "Old Trafford",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
       "awayScore": "0",
       "broadcasters": [
         "Peacock"
@@ -159,10 +159,10 @@
       "home": "Newcastle United",
       "away": "Nottingham Forest",
       "venue": "St. James' Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "2",
       "broadcasters": [
         "Peacock"
       ],
@@ -176,10 +176,10 @@
       "home": "Aston Villa",
       "away": "Liverpool",
       "venue": "Villa Park",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "5",
       "broadcasters": [
         "USA Net",
         "Universo"
@@ -194,10 +194,10 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "venue": "Portman Road",
-      "status": "Scheduled",
-      "state": "pre",
+      "status": "Full Time",
+      "state": "post",
       "homeScore": "0",
-      "awayScore": "0",
+      "awayScore": "4",
       "broadcasters": [
         "Peacock"
       ],
@@ -532,23 +532,6 @@
       "url": "https://www.espn.com/soccer/match/_/gameId/401875076"
     },
     {
-      "id": "401878729",
-      "league": "eng.1",
-      "date": "2027-01-02T17:30Z",
-      "timeConfirmed": true,
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "venue": "Vitality Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "NBC"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878729"
-    },
-    {
       "id": "401882748",
       "league": "esp.1",
       "date": "2027-01-02T17:30Z",
@@ -564,6 +547,23 @@
         "ESPN+"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401882748"
+    },
+    {
+      "id": "401878729",
+      "league": "eng.1",
+      "date": "2027-01-02T17:30Z",
+      "timeConfirmed": true,
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "venue": "Vitality Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "NBC"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878729"
     },
     {
       "id": "401874986",
