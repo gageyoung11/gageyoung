@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:35:50.174Z",
+  "updatedAt": "2026-12-31T19:55:56.578Z",
   "from": "2026-12-31",
   "through": "2027-01-07",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Central Coast Mariners FC",
       "away": "Melbourne City FC",
       "venue": "Central Coast Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "2",
+      "awayScore": "5",
       "broadcasters": [
         "ESPN+"
       ],
