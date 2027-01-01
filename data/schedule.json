@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T19:55:56.578Z",
-  "from": "2026-12-31",
-  "through": "2027-01-07",
+  "updatedAt": "2027-01-01T07:04:17.775Z",
+  "from": "2027-01-01",
+  "through": "2027-01-08",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,40 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892110",
-      "league": "aus.1",
-      "date": "2026-12-31T08:00Z",
-      "timeConfirmed": true,
-      "home": "Central Coast Mariners FC",
-      "away": "Melbourne City FC",
-      "venue": "Central Coast Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "2",
-      "awayScore": "5",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892110"
-    },
-    {
-      "id": "401892109",
-      "league": "aus.1",
-      "date": "2027-01-01T04:00Z",
-      "timeConfirmed": true,
-      "home": "Auckland FC",
-      "away": "Adelaide United FC",
-      "venue": "Go Media Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892109"
-    },
     {
       "id": "401892108",
       "league": "aus.1",
@@ -407,7 +373,9 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "NBC"
+        "NBC",
+        "Peacock",
+        "Universo"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401878729"
     },
@@ -590,7 +558,10 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "USA Net",
+        "Universo"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879183"
     },
     {
@@ -707,7 +678,9 @@
       "state": "pre",
       "homeScore": "0",
       "awayScore": "0",
-      "broadcasters": [],
+      "broadcasters": [
+        "Peacock"
+      ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879180"
     },
     {
@@ -1151,6 +1124,117 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879170"
+    },
+    {
+      "id": "401892104",
+      "league": "aus.1",
+      "date": "2027-01-08T08:40Z",
+      "timeConfirmed": true,
+      "home": "Central Coast Mariners FC",
+      "away": "Western Sydney Wanderers FC",
+      "venue": "Central Coast Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892104"
+    },
+    {
+      "id": "401892103",
+      "league": "aus.1",
+      "date": "2027-01-08T10:45Z",
+      "timeConfirmed": true,
+      "home": "Perth Glory FC",
+      "away": "Macarthur FC",
+      "venue": "HBF Park",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892103"
+    },
+    {
+      "id": "401884691",
+      "league": "ger.1",
+      "date": "2027-01-08T19:30Z",
+      "timeConfirmed": true,
+      "home": "Borussia Dortmund",
+      "away": "Mainz",
+      "venue": "Signal Iduna Park",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884691"
+    },
+    {
+      "id": "401882742",
+      "league": "esp.1",
+      "date": "2027-01-08T20:00Z",
+      "timeConfirmed": true,
+      "home": "Elche",
+      "away": "Getafe",
+      "venue": "Estadio Martínez Valero",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882742"
+    },
+    {
+      "id": "401944096",
+      "league": "mex.1",
+      "date": "2027-01-09T01:00Z",
+      "timeConfirmed": true,
+      "home": "Atlante",
+      "away": "Querétaro",
+      "venue": "Estadio Banorte",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401944096"
+    },
+    {
+      "id": "401943976",
+      "league": "mex.1",
+      "date": "2027-01-09T03:00Z",
+      "timeConfirmed": true,
+      "home": "Atlas",
+      "away": "León",
+      "venue": "Estadio Jalisco",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401943976"
+    },
+    {
+      "id": "401944065",
+      "league": "mex.1",
+      "date": "2027-01-09T03:00Z",
+      "timeConfirmed": true,
+      "home": "FC Juárez",
+      "away": "Cruz Azul",
+      "venue": "Estadio Olímpico Benito Juárez",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401944065"
     }
   ]
 }
