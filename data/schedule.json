@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:04:17.775Z",
+  "updatedAt": "2027-01-01T19:56:38.000Z",
   "from": "2027-01-01",
   "through": "2027-01-08",
   "leagues": [
@@ -74,10 +74,10 @@
       "home": "Western Sydney Wanderers FC",
       "away": "Macarthur FC",
       "venue": "CommBank Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
+      "status": "Full Time",
+      "state": "post",
+      "homeScore": "3",
+      "awayScore": "1",
       "broadcasters": [
         "ESPN+"
       ],
