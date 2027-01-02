@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T19:56:38.000Z",
-  "from": "2027-01-01",
-  "through": "2027-01-08",
+  "updatedAt": "2027-01-02T06:34:57.528Z",
+  "from": "2027-01-02",
+  "through": "2027-01-09",
   "leagues": [
     {
       "id": "eng.1",
@@ -66,58 +66,6 @@
   ],
   "failures": [],
   "matches": [
-    {
-      "id": "401892108",
-      "league": "aus.1",
-      "date": "2027-01-01T08:00Z",
-      "timeConfirmed": true,
-      "home": "Western Sydney Wanderers FC",
-      "away": "Macarthur FC",
-      "venue": "CommBank Stadium",
-      "status": "Full Time",
-      "state": "post",
-      "homeScore": "3",
-      "awayScore": "1",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892108"
-    },
-    {
-      "id": "401879182",
-      "league": "eng.1",
-      "date": "2027-01-01T20:00Z",
-      "timeConfirmed": true,
-      "home": "Leeds United",
-      "away": "Everton",
-      "venue": "Elland Road",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "USA Net",
-        "Universo"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879182"
-    },
-    {
-      "id": "401892107",
-      "league": "aus.1",
-      "date": "2027-01-02T04:00Z",
-      "timeConfirmed": true,
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "venue": "Sky Stadium",
-      "status": "Scheduled",
-      "state": "pre",
-      "homeScore": "0",
-      "awayScore": "0",
-      "broadcasters": [
-        "ESPN+"
-      ],
-      "url": "https://www.espn.com/soccer/match/_/gameId/401892107"
-    },
     {
       "id": "401892106",
       "league": "aus.1",
@@ -679,7 +627,7 @@
       "homeScore": "0",
       "awayScore": "0",
       "broadcasters": [
-        "Peacock"
+        "USA Net"
       ],
       "url": "https://www.espn.com/soccer/match/_/gameId/401879180"
     },
@@ -1235,6 +1183,311 @@
       "awayScore": "0",
       "broadcasters": [],
       "url": "https://www.espn.com/soccer/match/_/gameId/401944065"
+    },
+    {
+      "id": "401892102",
+      "league": "aus.1",
+      "date": "2027-01-09T06:00Z",
+      "timeConfirmed": true,
+      "home": "Newcastle Jets",
+      "away": "Auckland FC",
+      "venue": "McDonald Jones Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892102"
+    },
+    {
+      "id": "401892101",
+      "league": "aus.1",
+      "date": "2027-01-09T07:00Z",
+      "timeConfirmed": true,
+      "home": "Brisbane Roar FC",
+      "away": "Melbourne Victory",
+      "venue": "Dolphin Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892101"
+    },
+    {
+      "id": "401892100",
+      "league": "aus.1",
+      "date": "2027-01-09T08:40Z",
+      "timeConfirmed": true,
+      "home": "Adelaide United FC",
+      "away": "Sydney FC",
+      "venue": "Hindmarsh Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401892100"
+    },
+    {
+      "id": "401882744",
+      "league": "esp.1",
+      "date": "2027-01-09T13:00Z",
+      "timeConfirmed": true,
+      "home": "Atlético Madrid",
+      "away": "Racing Santander",
+      "venue": "Riyadh Air Metropolitano",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882744"
+    },
+    {
+      "id": "401874794",
+      "league": "ita.1",
+      "date": "2027-01-09T14:00Z",
+      "timeConfirmed": true,
+      "home": "Monza",
+      "away": "Frosinone",
+      "venue": "U-Power Stadium",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874794"
+    },
+    {
+      "id": "401884688",
+      "league": "ger.1",
+      "date": "2027-01-09T14:30Z",
+      "timeConfirmed": true,
+      "home": "Eintracht Frankfurt",
+      "away": "Schalke 04",
+      "venue": "Deutsche Bank Park",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884688"
+    },
+    {
+      "id": "401884685",
+      "league": "ger.1",
+      "date": "2027-01-09T14:30Z",
+      "timeConfirmed": true,
+      "home": "FC Cologne",
+      "away": "SC Freiburg",
+      "venue": "RheinEnergieStadion",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884685"
+    },
+    {
+      "id": "401884683",
+      "league": "ger.1",
+      "date": "2027-01-09T14:30Z",
+      "timeConfirmed": true,
+      "home": "SC Paderborn 07",
+      "away": "RB Leipzig",
+      "venue": "Home Deluxe Arena",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884683"
+    },
+    {
+      "id": "401884689",
+      "league": "ger.1",
+      "date": "2027-01-09T14:30Z",
+      "timeConfirmed": true,
+      "home": "TSG Hoffenheim",
+      "away": "SV Elversberg",
+      "venue": "PreZero Arena",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884689"
+    },
+    {
+      "id": "401884690",
+      "league": "ger.1",
+      "date": "2027-01-09T14:30Z",
+      "timeConfirmed": true,
+      "home": "VfB Stuttgart",
+      "away": "FC Augsburg",
+      "venue": "MHPArena",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884690"
+    },
+    {
+      "id": "401882743",
+      "league": "esp.1",
+      "date": "2027-01-09T15:15Z",
+      "timeConfirmed": true,
+      "home": "Deportivo",
+      "away": "Rayo Vallecano",
+      "venue": "Riazor",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882743"
+    },
+    {
+      "id": "401875089",
+      "league": "ita.1",
+      "date": "2027-01-09T17:00Z",
+      "timeConfirmed": true,
+      "home": "AS Roma",
+      "away": "AC Milan",
+      "venue": "Olimpico",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875089"
+    },
+    {
+      "id": "401884687",
+      "league": "ger.1",
+      "date": "2027-01-09T17:30Z",
+      "timeConfirmed": true,
+      "home": "Borussia Mönchengladbach",
+      "away": "Bayern Munich",
+      "venue": "BORUSSIA-PARK",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884687"
+    },
+    {
+      "id": "401874997",
+      "league": "ita.1",
+      "date": "2027-01-09T19:45Z",
+      "timeConfirmed": true,
+      "home": "Bologna",
+      "away": "Genoa",
+      "venue": "Renato Dall'Ara",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "Paramount+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874997"
+    },
+    {
+      "id": "401882739",
+      "league": "esp.1",
+      "date": "2027-01-09T20:00Z",
+      "timeConfirmed": true,
+      "home": "Real Madrid",
+      "away": "Levante",
+      "venue": "Santiago Bernabéu",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [
+        "ESPN+"
+      ],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882739"
+    },
+    {
+      "id": "401944068",
+      "league": "mex.1",
+      "date": "2027-01-09T23:00Z",
+      "timeConfirmed": true,
+      "home": "Atlético de San Luis",
+      "away": "Pumas UNAM",
+      "venue": "Estadio Libertad Financiera",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401944068"
+    },
+    {
+      "id": "401944061",
+      "league": "mex.1",
+      "date": "2027-01-10T01:00Z",
+      "timeConfirmed": true,
+      "home": "América",
+      "away": "Necaxa",
+      "venue": "Estadio Banorte",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401944061"
+    },
+    {
+      "id": "401944071",
+      "league": "mex.1",
+      "date": "2027-01-10T01:00Z",
+      "timeConfirmed": true,
+      "home": "Tigres UANL",
+      "away": "Santos",
+      "venue": "Estadio Universitario",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401944071"
+    },
+    {
+      "id": "401944125",
+      "league": "mex.1",
+      "date": "2027-01-10T03:00Z",
+      "timeConfirmed": true,
+      "home": "Tijuana",
+      "away": "Guadalajara",
+      "venue": "Estadio Caliente",
+      "status": "Scheduled",
+      "state": "pre",
+      "homeScore": "0",
+      "awayScore": "0",
+      "broadcasters": [],
+      "url": "https://www.espn.com/soccer/match/_/gameId/401944125"
     }
   ]
 }
